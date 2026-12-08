@@ -1,163 +1,267 @@
-*{
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y proximity;
+}
+
+* {
     margin: 0;
     padding: 0;
-    color: snow;
-    scroll-behavior: smooth;
-    scroll-snap-type: y mandatory;
+    box-sizing: border-box;
 }
 
-body{
+body {
     overflow-x: hidden;
-    height: 100vh;
-}
-
-.main{
-    width: 100%;
-    height: 100%;
-}
-
-.nav-color{
-    background-color: rgba(0, 0, 0, .7);
-}
-
-section{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-    height: 100vh;
-}
-
-.pages{
-    width: 100%;
-    height: 100%;
-}
-
-.text-box{
     color: snow;
-    height: 100%;
+    background-color: #111315;
+}
+
+.main {
     width: 100%;
+}
+
+.nav-color {
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(4px);
+}
+
+section.pages {
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    scroll-snap-align: start;
+}
+
+.card-color {
+    background: rgba(0, 0, 0, 0.72);
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5.5rem 2rem 3.5rem;
+}
+
+.text-box {
+    color: snow;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
     text-align: center;
-    height: 100vh;
 }
 
-.text-box-about{
-    height: 70%;
+.hero-actions {
+    margin-top: 1.5rem;
 }
 
-.list-group-item {
-background-color: transparent;
-border-radius: 0;
-color: #fff;
+.hero-actions .btn {
+    margin: 0.25rem;
+    font-weight: 600;
 }
 
-#presentation-image{
-    margin-top: 6vh;
+#presentation-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 2rem;
+    border: 2px solid rgba(255, 255, 255, 0.35);
 }
 
-.row{
+#About .row {
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    align-items: stretch;
 }
 
-.column{
+.column {
     display: flex;
     flex-direction: column;
-    flex-basis: 100%;
     flex: 1;
+    padding: 0 2rem;
 }
 
-.column-left{
-    text-align: end;
+.column-left {
+    text-align: right;
 }
 
-.experience{
-    height: 65%;
-    
+.column-right {
+    text-align: left;
 }
 
-.studies{
-    height: 50%;
+.line.v-divider {
+    width: 2px;
+    background-color: rgba(255, 255, 255, 0.35);
+    flex-shrink: 0;
 }
 
-.line{
-    width: 1.5%;
-    height: 100%;
-    background-color: snow;
-    color: snow;
+.experience,
+.studies,
+.about {
+    height: auto;
+    margin-bottom: 1.75rem;
 }
 
-ul{
+.info-text {
+    padding-left: 10%;
+}
+
+.progress-container {
+    width: 100%;
+    height: auto;
+}
+
+.skill-group {
+    margin-bottom: 0.9rem;
+}
+
+.skill-group strong {
+    display: block;
+    font-size: 0.95rem;
+    color: #ffffff;
+}
+
+.skill-group span {
+    font-size: 0.88rem;
+    color: rgba(255, 250, 250, 0.85);
+}
+
+ul {
     list-style: none;
 }
 
-.column-right{
-    text-align: start;
+#About ul li {
+    margin-bottom: 0.45rem;
 }
 
-.progress-container{
-    width: 40%;
-    height: 10%;
+.presentation-header {
+    text-align: center;
+    margin-bottom: 1rem;
 }
 
-.info-text{
-    padding-left: 50%;
-    justify-content: end;
+.active-text {
+    max-width: 850px;
+    margin: 1.5rem auto 0;
 }
 
-.presentation-header{
-    margin-top: 6vh;
+.list-group-item {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    margin-bottom: 0.6rem;
+    color: snow;
+    transition: background-color 0.2s ease;
 }
 
-.card-color{
-    background: rgba(0, 0, 0, .7);
+.list-group-item-action:hover,
+.list-group-item-action:focus {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+
+.resume-body {
+    text-align: left;
+    max-width: 900px;
     width: 100%;
-    height: 100%;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 2rem 2.5rem;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
-ul li.mail::before{
-    content: "\f0e0";
-    font-family: "Font Awesome 5 Free";
+.resume-body h1 {
+    display: none;
 }
 
-section#Home{
+.resume-body h2 {
+    font-size: 1.25rem;
+    margin-top: 1.6rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    padding-bottom: 0.35rem;
+    letter-spacing: 0.5px;
+}
+
+.resume-body h3 {
+    font-size: 1.05rem;
+    margin-top: 1.1rem;
+    font-weight: 600;
+}
+
+.resume-body ul {
+    list-style: disc;
+    padding-left: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.resume-body ul li {
+    margin-bottom: 0.35rem;
+    line-height: 1.5;
+}
+
+.resume-body a {
+    color: #8ab4f8;
+}
+
+section#Home {
     background: url(/assets/wallpaper1.jpg) no-repeat center center/cover;
-    scroll-snap-align: start;
 }
 
-section#About{
+section#About {
     background: url(/assets/wallpaper2.jpg) no-repeat center center/cover;
-    scroll-snap-align: start;
 }
 
-section#Active{
+section#Active {
     background: url(/assets/wallpaper3.jpg) no-repeat center center/cover;
-    scroll-snap-align: start;
 }
 
+section#Resume {
+    background: url(/assets/wallpaper1.jpg) no-repeat center center/cover;
+    background-attachment: fixed;
+}
 
-@media screen and (max-width: 800px){
-    .line{
-        width: 3%;
-    }
-    .progress-container{
-        width: 50%;
-    }
-    
-    .info-text{
-        padding-left: 7%;
+section#Resume .card-color {
+    background: rgba(12, 14, 18, 0.88);
+}
+
+@media screen and (max-width: 800px) {
+    .card-color {
+        padding: 4.5rem 1rem 2.5rem;
     }
 
-    .experience{
-        padding-left: 3%;
-        height: 40%;
+    #About .row {
+        flex-direction: column;
     }
-    
-    .studies{
-        height: 40%;
+
+    .column {
+        padding: 0 0.5rem;
+    }
+
+    .column-left {
+        text-align: left;
+    }
+
+    .info-text {
+        padding-left: 0;
+    }
+
+    .line.v-divider {
+        width: 100%;
+        height: 1px;
+        margin: 1rem 0 1.5rem;
+    }
+
+    .resume-body {
+        padding: 1.25rem;
     }
 }
