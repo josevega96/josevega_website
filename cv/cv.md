@@ -26,7 +26,7 @@ experience_summary:
 
 education_certs:
   - "B.S. in Systems Engineering — UVM (2020 – 2025)"
-  - "AWS Certified Cloud Practitioner (SAA In Progress)"
+  - "RED HAT CERTIFIED SYSTEMS ADMINISTRATOR (RHCSA)"
   - "Cisco Certified Network Associate (CCNA)"
   - "Broadcom Proven Professional — VMware Cloud Foundation"
   - "English Proficiency: C1 Advanced (IELTS Band 7)"
@@ -103,7 +103,7 @@ Systems Engineer specialized in container orchestration, enterprise Linux infras
 
 ## CERTIFICATIONS & LANGUAGES
 
-* **AWS Certified Solutions Architect – Associate** *(In Progress)*
+* **RED HAT CERTIFIED SYSTEMS ADMINISTRATOR (RHCSA)** *EX200*
 * **AWS Certified Cloud Practitioner** — Amazon Web Services
 * **Cisco Certified Network Associate (CCNA: Introduction to Networks)** — Cisco
 * **Broadcom Proven Professional – VMware Cloud Foundation** *(Pre-Sales Partner)*
